@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#172216">
+<title>Mori — La Colección Matcha</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mori — La Colección Matcha">
+<meta property="og:description" content="Verde, a cámara lenta. Explora tres vertidos animados por scroll de Mori Tea Atelier.">
+<meta property="og:image" content="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/7ee2862e-2537-470c-9b51-6a007b877f5f_original.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="840">
+<meta property="og:image:alt" content="Matcha girando en un latte de fresa junto a las tarjetas de sabor orbitantes de Mori.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/7ee2862e-2537-470c-9b51-6a007b877f5f_original.jpg">
+<meta name="description" content="Explora tres vertidos de matcha de Mori tea atelier. Descubre las notas de cata y prepara un vaso en casa.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23233220'/%3E%3Ctext x='6' y='46' fill='%23eaf0ca' font-family='Georgia' font-size='56' font-style='italic'%3Em%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#collection">Saltar a la colección</a>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute"><defs>
+<symbol id="sprig" viewBox="0 0 32 24"><path d="M3 21C12 17 20 13 28 3M12 17C9 12 10 7 13 4c3 3 4 8 1 12M17 14C19 8 24 6 30 6c-2 5-6 9-13 8M7 19C4 18 2 15 1 12c5 0 8 2 10 5"></path></symbol>
+<symbol id="whisk" viewBox="0 0 24 24"><path d="m13 9 3-6c.7-1.4 3.4-.3 2.8 1.1L16 10m-3.5-1.6 4.3 1.8M12.7 10c-3 1.1-6.2 4.6-6.9 7.8-.4 2.1 4.3 4.2 6.1 2.5 2-2 3.4-6.6 3.4-9.5M13.8 10.6l-5.1 9.6"></path></symbol>
+</defs></svg>
+<main>
+<div class="hero-run" id="top">
+<section class="hero" data-pour="0" aria-label="Vertidos de matcha destacados">
+<div class="landscape">
+  <div class="plate underlay" aria-hidden="true">
+    <div class="scene art0 active"></div>
+    <div class="scene art1"></div>
+    <div class="scene art2"></div>
+  </div>
+  <div class="orbit" role="group" aria-label="Tarjetas de sabor orbitantes">
+    <button type="button" class="flavor-card" data-flavor="0" aria-label="El Original" aria-pressed="true">
+      <img alt="" draggable="false" src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/514002f4-f35a-47e5-a1fa-e9fb5530a28b_original.webp">
+    </button>
+    <button type="button" class="flavor-card" data-flavor="1" aria-label="Frutos Rojos" aria-pressed="false">
+      <img alt="" draggable="false" src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/5e539d18-f7d9-4521-b477-b46003ef8818_original.webp">
+    </button>
+    <button type="button" class="flavor-card" data-flavor="2" aria-label="Yuzu Fizz" aria-pressed="false">
+      <img alt="" draggable="false" src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/86d76cc7-54f3-4694-8805-f719807c7a0c_original.webp">
+    </button>
+  </div>
+  <div class="plate glass-overlay" aria-hidden="true">
+    <div class="scene art0 active"></div>
+    <div class="scene art1"></div>
+    <div class="scene art2"></div>
+    <canvas id="pour-film" width="672" height="1104" hidden=""></canvas>
+  </div>
+</div>
+<div class="shade"></div>
+<canvas id="air" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1"></canvas>
+<header>
+  <a class="brand" href="#top" aria-label="Mori tea atelier, inicio">
+    <span class="wordmark">mori.</span>
+    <span class="brand-detail">Tea<br>atelier</span>
+  </a>
+  <nav class="navlinks" aria-label="Navegación principal">
+    <a href="#collection">La colección</a>
+    <a href="#ritual">El ritual</a>
+  </nav>
+  <a class="top-cta" href="#ritual">
+    <svg class="icon" aria-hidden="true"><use href="#whisk"></use></svg>
+    Preparar una taza
+  </a>
+</header>
+<div class="hero-copy">
+  <div id="hero-text">
+    <p class="kicker micro">
+      <svg class="leaf" aria-hidden="true"><use href="#sprig"></use></svg>
+      <span id="edition">El matcha original</span>
+    </p>
+    <h1><span id="title-a">Verde, a</span> <em id="title-b">cámara lenta.</em></h1>
+    <p class="lede" id="description">Nubes de leche fría. Una cinta de matcha. Un momento tranquilo, servido sobre hielo.</p>
+  </div>
+  <button class="pill" id="open-feature" aria-haspopup="dialog">Notas de cata <span class="plus" aria-hidden="true">+</span></button>
+</div>
+<div class="macro-note" inert="">
+  <strong class="macro-name">El Original</strong>
+  <small class="macro-notes">Leche aterciopelada · hierbas frescas</small>
+  <button type="button" class="macro-action" aria-haspopup="dialog">Notas de cata <span aria-hidden="true">+</span></button>
+</div>
+<div class="deck">
+  <div class="switches" role="group" aria-label="Elige un vertido destacado">
+    <button class="pour-tab" data-select="0" aria-pressed="true"><span class="swatch s0"></span>El Original</button>
+    <button class="pour-tab" data-select="1" aria-pressed="false"><span class="swatch s1"></span>Frutos Rojos</button>
+    <button class="pour-tab" data-select="2" aria-pressed="false"><span class="swatch s2"></span>Yuzu Fizz</button>
+  </div>
+  <a class="scroll-cue" href="#collection"><span>Desplázate para servir</span><i aria-hidden="true">↓</i></a>
+</div>
+</section>
+</div>
+
+<section class="collection" id="collection" aria-labelledby="menu-title">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="micro overline">
+          <svg class="leaf" aria-hidden="true"><use href="#sprig"></use></svg>
+          La colección
+        </p>
+        <h2 class="display" id="menu-title">Encuentra tu <em>vertido.</em></h2>
+      </div>
+      <p>Explora el matcha, la fresa y el yuzu que dan carácter a cada vaso.</p>
+    </div>
+    <div class="gallery">
+      <button class="card" data-notes="0" aria-haspopup="dialog">
+        <span class="card-view">
+          <span class="card-img" style="background-image:var(--ingredient0);--finished-pour:var(--c0)"></span>
+        </span>
+        <span class="card-caption">
+          <span class="card-heading">
+            <span class="card-title">El Original</span>
+            <span class="card-icon" aria-hidden="true">+</span>
+          </span>
+          <span class="card-notes">Leche aterciopelada · hierbas frescas</span>
+        </span>
+      </button>
+      <button class="card" data-notes="1" aria-haspopup="dialog">
+        <span class="card-view">
+          <span class="card-img" style="background-image:var(--ingredient1);--finished-pour:var(--c1)"></span>
+        </span>
+        <span class="card-caption">
+          <span class="card-heading">
+            <span class="card-title">Frutos Rojos</span>
+            <span class="card-icon" aria-hidden="true">+</span>
+          </span>
+          <span class="card-notes">Fresa · crema suave</span>
+        </span>
+      </button>
+      <button class="card" data-notes="2" aria-haspopup="dialog">
+        <span class="card-view">
+          <span class="card-img" style="background-image:var(--ingredient2);--finished-pour:var(--c2)"></span>
+        </span>
+        <span class="card-caption">
+          <span class="card-heading">
+            <span class="card-title">Yuzu Fizz</span>
+            <span class="card-icon" aria-hidden="true">+</span>
+          </span>
+          <span class="card-notes">Cáscara de cítrico · burbujas finas</span>
+        </span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<section class="ritual" id="ritual" aria-labelledby="ritual-title">
+  <div class="ritual-photo" role="img" aria-label="Un batidor de bambú reposando en un bol artesanal de matcha recién batido"></div>
+  <div class="ritual-copy">
+    <p class="micro overline">
+      <svg class="leaf" aria-hidden="true"><use href="#sprig"></use></svg>
+      El ritual
+    </p>
+    <h2 class="display" id="ritual-title">Antes del <em>vertido.</em></h2>
+    <p class="intro">Cada vaso empieza con el mismo pequeño ritual. Solo necesitas un bol, un batidor y un poco de agua tibia.</p>
+    <button class="ingredient-link" hidden="" aria-haspopup="dialog">Ingredientes para un vaso <span aria-hidden="true">+</span></button>
+    <div class="steps">
+      <details open="">
+        <summary><b>01</b>Tamiza el té</summary>
+        <p>Pasa 2 gramos de matcha por un colador fino a un bol seco. Rompe los grumos con el dorso de una cuchara.</p>
+      </details>
+      <details id="whisk-step">
+        <summary><b>02</b>Bate hasta que quede sedoso</summary>
+        <p>Añade 50 ml de agua tibia, alrededor de 75 °C. Bate con un movimiento rápido en forma de W durante unos 20 segundos, hasta que la superficie se cubra de finas burbujas.</p>
+        <button class="timer" id="clock" aria-label="Iniciar temporizador de 20 segundos">
+          <span id="clock-label">Iniciar temporizador</span>
+          <span class="timer-output" id="time">0:20</span>
+        </button>
+        <span role="status" class="sr" id="timer-status"></span>
+      </details>
+      <details>
+        <summary><b>03</b>Termina tu vaso</summary>
+        <p id="finish-copy">Llena un vaso con hielo y 150 ml de leche fría. Vierte el matcha batido lentamente sobre el hielo para dejar una capa verde encima.</p>
+      </details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <a class="brand" href="#top" aria-label="Mori, volver arriba">
+    <span class="wordmark">mori.</span>
+    <span class="brand-detail">Tea<br>atelier</span>
+  </a>
+  <nav class="footlinks" aria-label="Pie de página">
+    <a href="#collection">La colección</a>
+    <a href="#top">Volver arriba ↑</a>
+  </nav>
+</footer>
+
+<dialog id="notes" aria-labelledby="note-title">
+  <button class="close" id="close-notes" aria-label="Cerrar notas de cata" autofocus="">×</button>
+  <div class="note-layout">
+    <div class="note-photo" aria-hidden="true"></div>
+    <div class="note-body">
+      <p class="overline micro">Notas de cata <span class="serving">Un vaso</span></p>
+      <h2 class="note-title" id="note-title"></h2>
+      <p class="note-desc"></p>
+      <dl class="recipe"></dl>
+      <button class="pill" id="make-recipe">Preparar este vertido <svg class="icon" aria-hidden="true"><use href="#whisk"></use></svg></button>
+    </div>
+  </div>
+</dialog>
+
+<script src="js/helpers.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
